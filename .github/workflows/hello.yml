@@ -1,12 +1,19 @@
-# workflow 
-# should have Name
+# Workflow
 
+name: Hello
+# On tells when the workflow should run
+on:
+  workflow_dispatch:
 
-#jobs
-#should be inside the workflow
-
-# Steps 
-# shoudl be inside the job
-
-#Action
-# should be inside the Steps
+# Job tells what the workflow should do, there can be one or more than one jobs, hence 
+#we  
+jobs:
+# 1st job ( give identation)
+  say-hello:
+  # creates an Ephermal Container with Ubuntu running
+    runs-on: ubuntu-latest
+    # that emphermal container will hav esteps to execute, hence name those steps and use r `run:
+    # run has commands
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
